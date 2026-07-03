@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="CA Gaurang Shah & Co. Chartered Accountants offering audit, taxation, GST, ROC, and financial advisory services in Borivali and Vasai." />
+
+  <title>CA Gaurang Shah & Co. | Chartered Accountants</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      line-height: 1.6;
+      color: #333;
+      background-color: #f9f9f9;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    header {
+      background-color: #004080;
+      color: #fff;
+      padding: 18px 0;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    }
+
+    .header-content {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .brand img {
+      width: 55px;
+      height: 55px;
+      object-fit: contain;
+      background-color: #fff;
+      border-radius: 8px;
+      padding: 4px;
+    }
+
+    .brand h1 {
+      font-size: 1.5rem;
+      font-weight: 700;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 22px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      color: #ffcc00;
+    }
+
+    .hero {
+      background:
+        linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
+        url("https://images.unsplash.com/photo-1521791136064-7986c2920216?fit=crop&w=1500&q=80")
+        center/cover no-repeat;
+      color: #fff;
+      text-align: center;
+      padding: 120px 20px;
+    }
+
+    .hero h2 {
+      color: #ffcc00;
+      font-size: 2.7rem;
+      margin-bottom: 12px;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+    }
+
+    .section {
+      padding: 70px 20px;
+      background-color: #fff;
+    }
+
+    .section.light {
+      background-color: #f1f5fb;
+    }
+
+    .section h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      color: #004080;
+      font-size: 2rem;
+    }
+
+    .section p {
+      margin-bottom: 15px;
+      font-size: 1rem;
+    }
+
+    .services-list {
+      list-style: none;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 18px;
+    }
+
+    .services-list li {
+      background-color: #e6f0ff;
+      padding: 18px;
+      border-left: 5px solid #004080;
+      border-radius: 6px;
+      font-weight: 500;
+    }
+
+    .team-box {
+      text-align: center;
+    }
+
+    .profile-img {
+      width: 320px;
+      height: 420px;
+      border-radius: 25px;
+      border: 5px solid #004080;
+      box-shadow: 0 10px 25px rgba(0,0,0,.2);
+
+      object-fit: cover;
+      object-position: center top;
+
+      display: block;
+      margin: 30px auto;
+    }
+
+    .team-box h3 {
+      color: #004080;
+      font-size: 1.4rem;
+      margin-bottom: 8px;
+    }
+
+    .contact-info {
+      background-color: #f8fbff;
+      padding: 20px;
+      border-radius: 8px;
+      border-left: 5px solid #004080;
+      margin-top: 20px;
+    }
+
+    footer {
+      background-color: #00264d;
+      color: #fff;
+      text-align: center;
+      padding: 18px 10px;
+    }
+
+    @media (max-width: 768px) {
+      .header-content {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .brand {
+        justify-content: center;
+      }
+
+      .brand h1 {
+        font-size: 1.25rem;
+      }
+
+      .brand img {
+        width: 48px;
+        height: 48px;
+      }
+
+      nav ul {
+        justify-content: center;
+      }
+
+      .hero {
+        padding: 90px 20px;
+      }
+
+      .hero h2 {
+        font-size: 2rem;
+      }
+
+      .profile-img {
+        width: 280px;
+        height: 280px;
+        object-position:center 8%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="container header-content">
+      <div class="brand">
+        <img src="./office logo.png" alt="CA Gaurang Shah & Co. Logo">
+        <h1>CA Gaurang Shah & Co.</h1>
+      </div>
+
+      <nav aria-label="Main Navigation">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#team">Team</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero">
+      <div class="container">
+        <h2>Your Trusted Chartered Accountants</h2>
+        <p>Professional. Reliable. Experienced.</p>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container">
+        <h2>About Us</h2>
+
+        <p>
+          For over 20 years, CA Gaurang Shah & Co. has been a trusted name in Chartered Accountancy, delivering exceptional financial, taxation, audit, and advisory services with unwavering integrity and professional excellence. Since our establishment in 2005, we have built enduring relationships with individuals, entrepreneurs, startups, SMEs, and corporate organizations by providing solutions that are accurate, transparent, and tailored to each client's unique requirements.
+
+Our philosophy extends beyond compliance—we believe in empowering businesses and individuals with strategic financial guidance that enables sustainable growth, informed decision-making, and long-term success. Combining technical expertise with a deep understanding of evolving regulatory frameworks, we ensure every client receives practical, timely, and dependable advice.
+
+At CA Gaurang Shah & Co., professionalism, ethics, confidentiality, and client satisfaction form the foundation of everything we do. Our commitment to excellence has earned the trust of our clients, many of whom have partnered with us for decades. As financial landscapes continue to evolve, we remain dedicated to delivering innovative, reliable, and value-driven solutions that help our clients navigate challenges with confidence and seize new opportunities.
+        </p>
+      </div>
+    </section>
+
+    <section id="services" class="section light">
+      <div class="container">
+        <h2>Our Services</h2>
+
+        <ul class="services-list">
+          <li>Audit & Assurance</li>
+          <li>Tax Planning & Compliance</li>
+          <li>GST Advisory</li>
+          <li>Business Registration</li>
+          <li>Financial Reporting</li>
+          <li>ROC & Company Law Services</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="team" class="section">
+      <div class="container team-box">
+        <h2>Our Team</h2>
+
+        <img class="profile-img" src="gaurang formal.png" alt="CA Gaurang B Shah">
+
+        <h3>CA Gaurang B Shah</h3>
+        <p>
+          Founder, Gaurang B Shah & Company<br>
+          Chartered Accountant
+        </p>
+      </div>
+    </section>
+
+    <section id="contact" class="section light">
+      <div class="container">
+        <h2>Contact Us</h2>
+
+        <div class="contact-info">
+          <p><strong>Head Office:</strong>  W92 204, Wazira Naka,Borivali West</p>
+          <p><strong>Vasai Branch:</strong> Kashmiri Bhavan, Anand Nagar, Vasai West</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2025 CA Gaurang Shah & Co. Chartered Accountants. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
